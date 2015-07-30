@@ -38,7 +38,7 @@
 
 ## Classes
 1. Avoid public attributes - use setters/getters.
-2. Use `_` for private variable names.
+2. Use `_` for private/protected variable names.
 3. Initialize all private variables to a sentinel value or `null`.
 4. Order should be:
   - Static members
