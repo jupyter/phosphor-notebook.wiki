@@ -9,9 +9,7 @@
 
 ## Types
 1. Do not export types/functions unless you need to share it across multiple components.
-2. Do not introduce new types/values to the global namespace.
-3. Shared types should be defined in 'types.ts'.
-4. Within a file, type definitions should come first.
+2. Within a file, type definitions should come first.
 
 ## Flags
 1. More than 2 Boolean properties on a type should be turned into flags.
@@ -38,6 +36,18 @@
 9. The `export` keyword should be on its own line.
 10. Function declarations are allowed to wrap lines, but prefer 80 characters for other lines.
 
+## Classes
+1. Avoid public attributes - use setters/getters.
+2. Use `_` for private variable names.
+3. Initialize all private variables to a sentinel value or `null`.
+4. Order should be:
+- Static Members
+- Static Methods
+- Public Methods
+- Protected Methods
+- Private Methods
+- Protected Members
+- Private members
 
 ## Examples
 - Interface declaration:
