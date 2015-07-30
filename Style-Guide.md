@@ -58,11 +58,9 @@ interface IMessage {
 2. If-Else block:
 
 ```typescript
-    if (parent) {
-      this._parent = null;
-      algo.remove(parent._children, this);
-      sendMessage(parent, new ChildMessage('child-removed', this));
-    } else if (this.isAttached) {
-      this.detach();
-    }
+if (parent) {
+  this._parent = null;
+} else if (this.isAttached) {
+  this.detach(); 
+}
 ```
