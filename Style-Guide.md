@@ -40,7 +40,7 @@
 
 
 ## Examples
-1. Interface declaration:
+- Interface declaration:
 
 ```typescript
 /**
@@ -55,7 +55,7 @@ interface IMessage {
 }
 ```
 
-2. If-Else block:
+- If-Else block:
 
 ```typescript
 if (parent) {
