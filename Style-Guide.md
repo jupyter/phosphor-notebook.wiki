@@ -36,6 +36,7 @@
 7. `else` goes on a separate line from the closing curly brace.
 8. Use two (2) spaces for tabs.
 9. The `export` keyword should be on its own line.
+10. Function declarations are allowed to wrap lines, but prefer 80 characters for other lines.
 
 
 ## Examples
