@@ -33,7 +33,7 @@
   2. `if (x < 10) { }`
   3. `function f(x: number, y: string): void { }`
 6. Use a single declaration per variable statement <br />(i.e. use `var x = 1; var y = 2;` over `var x = 1, y = 2;`).
-7. `else` goes on a separate line from the closing curly brace.
+7. `else` goes on the same line as the closing curly brace.
 8. Use two (2) spaces for tabs.
 9. The `export` keyword should be on its own line.
 10. Function declarations are allowed to wrap lines, but prefer 80 characters for other lines.
@@ -53,4 +53,16 @@ interface IMessage {
    */
   type: string;
 }
+```
+
+2. If-Else block:
+
+```typescript
+    if (parent) {
+      this._parent = null;
+      algo.remove(parent._children, this);
+      sendMessage(parent, new ChildMessage('child-removed', this));
+    } else if (this.isAttached) {
+      this.detach();
+    }
 ```
