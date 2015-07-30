@@ -6,6 +6,7 @@
 5. Use camelCase for property names and local variables.
 6. Use "_" as a prefix for private properties.
 7. Use whole words in names when possible.
+8. User UPPERCASE for global constants.
 
 ## Types
 1. Do not export types/functions unless you need to share it across multiple components.
