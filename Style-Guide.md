@@ -75,3 +75,40 @@ if (parent) {
   this.detach(); 
 }
 ```
+
+- Bit flags:
+
+```typescript
+export
+enum WidgetFlag {
+  /**
+   * The widget is attached to the DOM.
+   */
+  IsAttached = 0x1,
+}
+```
+
+```typescript
+  /**
+   * Test whether the given widget flag is set.
+   */
+  testFlag(flag: WidgetFlag): boolean {
+    return (this._wflags & flag) !== 0;
+  }
+
+  /**
+   * Set the given widget flag.
+   */
+  setFlag(flag: WidgetFlag): void {
+    this._wflags |= flag;
+  }
+
+  /**
+   * Clear the given widget flag.
+   */
+  clearFlag(flag: WidgetFlag): void {
+    this._wflags &= ~flag;
+  }
+
+  private _wflags = 0;
+```
