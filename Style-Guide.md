@@ -41,12 +41,12 @@
 2. Use `_` for private variable names.
 3. Initialize all private variables to a sentinel value or `null`.
 4. Order should be:
-  - Static Members
-  - Static Methods
-  - Public Methods
-  - Protected Methods
-  - Private Methods
-  - Protected Members
+  - Static members
+  - Static methods
+  - Public methods
+  - Protected methods
+  - Private methods
+  - Protected members
   - Private members
 
 ## Examples
