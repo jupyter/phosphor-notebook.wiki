@@ -41,7 +41,7 @@
 ## Examples
 1. Interface declaration:
 
-```
+```typescript
 /**
  * The base message object which can be sent to a message handler.
  */
