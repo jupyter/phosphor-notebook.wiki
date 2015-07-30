@@ -89,6 +89,8 @@ enum WidgetFlag {
 ```
 
 ```typescript
+export
+class Widget {
   /**
    * Test whether the given widget flag is set.
    */
@@ -111,4 +113,5 @@ enum WidgetFlag {
   }
 
   private _wflags = 0;
+}
 ```
