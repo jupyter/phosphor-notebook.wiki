@@ -6,14 +6,14 @@
 5. Use camelCase for property names and local variables.
 6. Use "_" as a prefix for private properties.
 7. Use whole words in names when possible.
-8. User UPPERCASE for global constants.
+8. Use UPPERCASE for global constants.
 
 ## Types
 1. Do not export types/functions unless you need to share it across multiple components.
 2. Within a file, type definitions should come first.
 
 ## Flags
-1. More than 2 Boolean properties on a type should be turned into flags.
+1. More than 2 Boolean properties on a type should be turned into bit flags (see example below).
 
 ## Comments
 1. Use JSDoc style comments for functions, interfaces, enums, and classes.
@@ -35,7 +35,7 @@
 7. `else` goes on the same line as the closing curly brace.
 8. Use two (2) spaces for tabs.
 9. The `export` keyword should be on its own line.
-10. Function declarations are allowed to wrap lines, but prefer 80 characters for other lines.
+10. Function and class signatures can exceed 80 chars; use 80 chars for all other lines
 
 ## Classes
 1. Avoid public attributes - use setters/getters.
