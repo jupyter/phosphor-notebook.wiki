@@ -26,10 +26,9 @@
 7. Function and class signatures can exceed 80 chars; use 80 chars for all other lines.
 
 ## Classes
-1. Avoid public attributes - use setters/getters.
-2. Use `_` for private/protected variable names.
-3. Initialize all private variables to a sentinel value or `null`.
-4. Order should be:
+1. Avoid public attributes; use setters/getters.
+2. Initialize all private variables to a sentinel value or `null`.
+3. Order should be:
   - Static members
   - Static methods
   - Public methods
